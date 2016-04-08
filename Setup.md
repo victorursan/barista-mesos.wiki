@@ -20,4 +20,9 @@ There are some great tutorial about this on [DigitalOcean](https://www.digitaloc
 5. Make sure you have `JDK 8` on every master node and run the following command:
 
     `java -jar barista-assembly-0.0.1.jar`
-you may have a different jar name.
+you may have a different jar name. Now the service should start and listen on port :9000
+
+6. Try to connect to the service from your host machine, via the browser
+
+    `192.168.33.9:9000/status`  
+(the ip of a master node on witch the service is running)you should se the runtime  
