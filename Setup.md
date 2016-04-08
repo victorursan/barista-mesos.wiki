@@ -13,7 +13,7 @@ There are some great tutorial about this on [DigitalOcean](https://www.digitaloc
   
  This will create in the `/Barista/target/scala-2.11` folder a .jar which you will move on every master node
 
-4. On the master nodez, export the zookeeper config, the command will look something like:
+4. On the master nodes, export the zookeeper config, the command will look something like:
     
     `export ZK=zk://192.168.33.9:2181,192.168.33.10:2181,192.168.33.11:2181/mesos`
 
